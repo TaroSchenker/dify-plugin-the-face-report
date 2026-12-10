@@ -1,0 +1,44 @@
+version: 0.1.0
+type: plugin
+author: knownbyone
+contact: contact@thefacereport.com
+name: the_face_report
+label:
+  en_US: The Face Report
+  zh_Hans: The Face Report
+  pt_BR: The Face Report
+  ja_JP: The Face Report
+description:
+  en_US: "Look up structured eyewear frame recommendations, hairstyle guides, proportion reasoning, and aggregate face-shape distribution statistics from The Face Report public API."
+  zh_Hans: "通过 The Face Report 公共 API 查询脸型眼镜框推荐、发型指南、比例说明以及脸型分布统计数据。"
+  pt_BR: "Consulte recomendações de armações de óculos, cortes de cabelo, explicações de proporção e estatísticas de formato de rosto na API pública do The Face Report."
+  ja_JP: "The Face Report 公開APIから、顔型別のメガネフレーム推奨、ヘアスタイルガイド、比率の解説、顔型分布統計を取得します。"
+icon: icon.png
+tags:
+  - utilities
+  - business
+resource:
+  memory: 268435456
+  permission:
+    tool:
+      enabled: true
+plugins:
+  tools:
+    - provider/the_face_report.yaml
+meta:
+  version: 0.1.0
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: null
+created_at: 2026-12-10T20:00:00Z
+privacy: PRIVACY.md
+repo: https://github.com/TaroSchenker/dify-plugin-the-face-report
+verified: false
+network:
+  domains:
+    - thefacereport.com

@@ -1,0 +1,23 @@
+identity:
+  author: knownbyone
+  name: the_face_report
+  label:
+    en_US: The Face Report
+    zh_Hans: The Face Report
+    pt_BR: The Face Report
+    ja_JP: The Face Report
+  description:
+    en_US: Public read-only eyewear, hairstyle, and face-shape statistics tools powered by https://thefacereport.com/developers. No API key required.
+    zh_Hans: 由 https://thefacereport.com/developers 提供的免费只读眼镜、发型与脸型统计工具，无需 API 密钥。
+    pt_BR: Ferramentas públicas e somente leitura de óculos, penteados e estatísticas de formato de rosto via https://thefacereport.com/developers. Sem chave de API.
+    ja_JP: https://thefacereport.com/developers 提供のAPIキー不要・読み取り専用のメガネ・ヘアスタイル・顔型統計ツール。
+  icon: icon.png
+  tags:
+    - utilities
+    - business
+tools:
+  - tools/get_face_shape_styles.yaml
+  - tools/get_face_shape_stats.yaml
+extra:
+  python:
+    source: provider/the_face_report.py

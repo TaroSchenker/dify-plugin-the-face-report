@@ -1,0 +1,19 @@
+identity:
+  name: get_face_shape_stats
+  author: knownbyone
+  label:
+    en_US: Get Face Shape Distribution Stats
+    zh_Hans: 获取脸型分布统计数据
+    pt_BR: Estatísticas de Distribuição de Formatos de Rosto
+    ja_JP: 顔型分布統計を取得
+description:
+  human:
+    en_US: Fetch aggregate face-shape distribution percentages and counts across 2,000,000+ anonymised analyses from The Face Report.
+    zh_Hans: 获取 The Face Report 超过 200 万次匿名分析的脸型分布百分比和统计数据。
+    pt_BR: Obtenha percentuais e contagens agregadas de formatos de rosto em mais de 2 milhões de análises anonimizadas do The Face Report.
+    ja_JP: The Face Report の200万件以上の匿名解析に基づく顔型分布の割合と件数を取得します。
+  llm: Retrieve aggregate population distribution percentages and sample counts across the six standard face shapes (oval, oblong, square, round, heart, diamond) from The Face Report.
+parameters: []
+extra:
+  python:
+    source: tools/get_face_shape_stats.py

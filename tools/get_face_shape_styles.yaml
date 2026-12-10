@@ -1,0 +1,54 @@
+identity:
+  name: get_face_shape_styles
+  author: knownbyone
+  label:
+    en_US: Get Face Shape Style Guide
+    zh_Hans: 获取脸型造型指南
+    pt_BR: Guia de Estilo por Formato de Rosto
+    ja_JP: 顔型スタイルガイド取得
+description:
+  human:
+    en_US: Fetch recommended eyewear frames, hairstyles, items to avoid, proportion reasoning, and the canonical guide URL for a given face shape.
+    zh_Hans: 获取指定脸型的眼镜框推荐、发型建议、避雷款式、比例说明及指南链接。
+    pt_BR: Obtenha armações de óculos recomendadas, cortes de cabelo, o que evitar e o guia completo para um formato de rosto.
+    ja_JP: 指定した顔型におすすめのメガネフレーム、ヘアスタイル、避けるべき形、解説とガイドURLを取得します。
+  llm: Look up eyewear frame recommendations, hairstyle suggestions, styling tips, and proportion reasoning for a specific face shape (oval, round, square, heart, diamond, or oblong).
+parameters:
+  - name: shape
+    type: select
+    required: true
+    form: llm
+    default: oval
+    options:
+      - value: oval
+        label:
+          en_US: Oval
+      - value: round
+        label:
+          en_US: Round
+      - value: square
+        label:
+          en_US: Square
+      - value: heart
+        label:
+          en_US: Heart
+      - value: diamond
+        label:
+          en_US: Diamond
+      - value: oblong
+        label:
+          en_US: Oblong
+    label:
+      en_US: Face Shape
+      zh_Hans: 脸型
+      pt_BR: Formato de Rosto
+      ja_JP: 顔型
+    human_description:
+      en_US: One of the six standard face shapes (oval, round, square, heart, diamond, oblong).
+      zh_Hans: 六种标准脸型之一（oval、round、square、heart、diamond、oblong）。
+      pt_BR: Um dos seis formatos padrão de rosto (oval, round, square, heart, diamond, oblong).
+      ja_JP: 6種類の標準的な顔型のいずれか（oval, round, square, heart, diamond, oblong）。
+    llm_description: The face shape to look up. Must be one of oval, round, square, heart, diamond, or oblong.
+extra:
+  python:
+    source: tools/get_face_shape_styles.py
